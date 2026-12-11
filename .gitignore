@@ -1,0 +1,17 @@
+# Java compiled files
+backend/out/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
